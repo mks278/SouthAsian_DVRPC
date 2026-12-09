@@ -31,6 +31,15 @@ Grocery stores and temples are concentrated in the Montgomery County and Chester
 ---
 
 ### Interactive map
+Coming Soon......
+
+Two interactive maps will zoom in on the region's two largest South Asian growth areas: the West Windsor–Plainsboro cluster in Mercer County, NJ, and the Downingtown–Exton cluster in Chester County, PA. 
+For each cluster, the maps will show:
+- South Asian share of population by tract (2020–24)
+- Median home value by tract (2020–24)
+- Indian and South Asian grocery stores, and Hindu, Sikh, and Jain places of worship
+- General Amenities: Passenger rail stations, public schools, and parks
+Hovering over a place will show key details.
 
 ---
 
