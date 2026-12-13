@@ -59,16 +59,28 @@ Classes for both variables are tertiles of the 71 tracts, so "low" and "high" ar
 
 ### Data and methods
 
-#### Map 1: 
+#### Map 1: South Asian Population
 **Sources:**
 - [American Community Survey 5-Year estimates](https://www.census.gov/data/developers/data-sets/acs-5year.html), U.S. Census Bureau for 2010-14, 2015-19, and 2020-24. Tables used B02006 & B02015 (South Asian groups) and B01003 (total population).
 - [Tract and county boundaries](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html) and [county subdivisions](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html) (U.S. Census Bureau, shapefiles)
 - [CARTO](https://carto.com/basemaps) for basemap
 
 **Data Processing:**
-- Combined the South Asian groups together, joined the tables to tracts by GEOID, converted the 2010-2014 data to 2020 tract boundaries using area overlay, labeled the towns that had the largest increase using spatial join. The change is shown in percentage points and not percentage increase.
+- Combined the South Asian groups together, joined the tables to tracts by GEOID, converted the 2010-2014 data to 2020 tract boundaries using area overlay, and labeled the towns that had the largest increase using spatial join. The change is shown in percentage points and not percentage increase.
 
 **Data Quality:**
 - 90% of the tracts had a CV of 40 or more. So, I have only hatched those where the share of the South Asian population is more than 2%. 
 
+#### Map 2: Cultural Amenities
+**Sources:**
+- South Asian Grocery Stores and Places of Worship were compiled from [Overture Maps](https://overturemaps.org/) and [OpenStreetMap](https://www.openstreetmap.org/).
+- Map 1 is used for the 2020-2024 share of the South Asian Population 
+- [CARTO](https://carto.com/basemaps) for basemap
 
+**Data Processing:**
+- Used keyword search to identify places within the DVRPC region and merged the places found by both sources within 200m.
+- Manually reviewed and cleaned both lists, removed duplicates, restaurants, doctors, motels, churches, and university buildings matched by the word temple.
+
+**Data Quality:**
+-  The sources overlap and may include false matches, a few places remain unverified. The keyword search returned many false matches (949 places of worship were reduced to 144, and 167 grocery stores were reduced to 45). All the mosques have been mapped, but several may cater to other religious groups beyond South Asia.
+   
