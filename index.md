@@ -84,3 +84,23 @@ Classes for both variables are tertiles of the 71 tracts, so "low" and "high" ar
 **Data Quality:**
 -  The sources overlap and may include false matches, a few places remain unverified. The keyword search returned many false matches (949 places of worship were reduced to 144, and 167 grocery stores were reduced to 45). All the mosques have been mapped, but several may cater to other religious groups beyond South Asia.
    
+#### Interactive Maps: 
+**Sources:**
+- Map 1 is used for the 2020-2024 share of the South Asian Population, and Map 2 for places of worship and grocery stores
+- [American Community Survey 5-Year estimates](https://www.census.gov/data/developers/data-sets/acs-5year.html), U.S. Census Bureau for median home value for 2020-24. Table used B25077.
+- DVRPC dataset: [Passenger Rail Stations](https://catalog.dvrpc.org/dataset/passenger-rail-stations), [Passenger Rail lines](https://arcgis.dvrpc.org/portal/rest/services/transportation/passengerrail/FeatureServer/0), and [Protected Open Space](https://catalog.dvrpc.org/dataset/protected-open-space)
+- [Public School Locations 2024–25](https://catalog.data.gov/dataset/public-school-locations-2024-25), National Center for Education Statistics.
+- Roads from [OpenStreetMap](https://www.openstreetmap.org/) and [Geofabrik](https://download.geofabrik.de/north-america/us.html) for New Jersey and Pennsylvania, the file was combined and clipped to the DVRPC region.
+- [CARTO](https://carto.com/basemaps) for basemap
+
+**Data Processing:**
+- For the study areas, tracts that gained a 5-percentage-point increase or more were grouped. I added a one-mile buffer to the identified clusters. The tracts whose centroid falls within the area were included (27 tracts in the West Windsor–Plainsboro cluster and 44 tracts in the Downingtown–King of Prussia corridor).
+- The distances are measured from the center of each tract to the nearest amenity, using a nearest-neighbor spatial join.
+- For walk zones around schools, a 0.5-mile buffer is used, and for parks (only public parks are considered), a 0.25-mile buffer is used. They have been overlaid on the tracts to arrive at the share of each tract within walking distance of such an amenity. 
+- For the suitability score, each amenity is weighted as follows: schools and grocery stores at 25%, parks and access to transit at 15%, and places of worship and home value at 10%. Home value has been used as a proxy for neighborhood quality.
+- For bivariate classes, the percentage of the South Asian population and the suitability score have been classified into three categories.
+
+**Data Quality:**
+-  Distances and walk zones are calculated based on straight-line distance, so it may overstate the accessibility.
+-  The DVRPC boundary has been used as a strict cutoff. So the study area along the edge of West Windsor–Plainsboro may understate accessibility to amenities.
+-  
