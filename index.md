@@ -60,12 +60,13 @@ Classes for both variables are tertiles of the 71 tracts, so "low" and "high" ar
 ### Data and methods
 
 #### Map 1: 
-- **Sources:**
+**Sources:**
 - [American Community Survey 5-Year estimates](https://www.census.gov/data/developers/data-sets/acs-5year.html), U.S. Census Bureau for 2010-14, 2015-19, and 2020-24. Tables used B02006 & B02015 (South Asian groups) and B01003 (total population).
-- [tract and county boundaries](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html) and [county subdivisions](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html) (U.S. Census Bureau, shapefiles)
+- [Tract and county boundaries](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html) and [county subdivisions](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html) (U.S. Census Bureau, shapefiles)
 - [CARTO](https://carto.com/basemaps) for basemap
-- **Data Processing:**
+**Data Processing:**
 - Combined the South Asian groups together, joined the tables to tracts by GEOID, converted the 2010-2014 data to 2020 tract boundaries using area overlay, labeled the towns that had the largest increase using spatial join. The change is shown in percentage points and not percentage increase.
-- **Data Quality:** 90% of the tracts had a CV of 40 or more. So, I have only hatched those where the share of the South Asian population is more than 2%. 
+**Data Quality:**
+- 90% of the tracts had a CV of 40 or more. So, I have only hatched those where the share of the South Asian population is more than 2%. 
 
 
