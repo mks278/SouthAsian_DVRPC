@@ -14,7 +14,7 @@ This project looks at where the South Asian community has grown in the 9-county 
 
 ---
 
-### Map 1: South Asian population, 2010–14 to 2020–24
+### Map 1: South Asian share of the population by census tract, 2010–14 to 2020–24
 
 ![South Asian share of population by census tract in three periods, and change over the decade](static_map1_south_asian_growth.png)
 
