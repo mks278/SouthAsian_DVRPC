@@ -31,15 +31,29 @@ Grocery stores and temples are concentrated in the Montgomery County and Chester
 ---
 
 ### Interactive map
-Coming Soon......
+The two areas where the South Asian share grew most (tracts gaining 5 or more percentage points, grouped within 1 mile, plus a 1-mile edge) are mapped below: **West Windsor–Plainsboro** (27 tracts, Mercer County) and the **Downingtown–King of Prussia corridor** (44 tracts, Chester and Montgomery counties).
 
-Two interactive maps will zoom in on the region's two largest South Asian growth areas: the West Windsor–Plainsboro cluster in Mercer County, NJ, and the Downingtown–Exton cluster in Chester County, PA. 
-For each cluster, the maps will show:
-- South Asian share of population by tract (2020–24)
-- Median home value by tract (2020–24)
-- Indian and South Asian grocery stores, and Hindu, Sikh, and Jain places of worship
-- General Amenities: Passenger rail stations, public schools, and parks
-Hovering over a place will show key details.
+Each tract is coloured by two things at once: its **% South Asian** (2020–24) and a **neighborhood suitability score** (0–100). Dark purple tracts are high on both; blue tracts are well served but have few South Asian residents so far; red tracts have many South Asian residents but lower access to amenities. Hover over a tract for all its values, and use the layer menu (top right) to switch layers.
+
+### West Windsor–Plainsboro
+<iframe src="map_west_windsor.html" width="100%" height="600" style="border:none;"></iframe>
+
+[Open full screen](map_west_windsor.html)
+
+### Downingtown–King of Prussia corridor
+<iframe src="map_chester_corridor.html" width="100%" height="600" style="border:none;"></iframe>
+
+[Open full screen](map_chester_corridor.html)
+
+**How the suitability score was built:** each tract was scored 0–1 on six measures, which were then combined with weights.
+- Public schools (25%): share of the tract within 0.5 mi of a public school
+- South Asian grocery stores (25%): distance to the nearest store
+- Rail stations (15%): distance to the nearest station
+- Public parks (15%): share of the tract within 0.25 mi of a park
+- Hindu, Sikh and Jain places of worship (10%): distance to the nearest one
+- Median home value (10%): higher counts as better, as a proxy for neighborhood quality; capped at the 95th percentile in the score
+
+Classes for both variables are tertiles of the 71 tracts, so "low" and "high" are relative to these two areas.
 
 ---
 
