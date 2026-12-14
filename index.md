@@ -103,3 +103,6 @@ Classes for both variables are tertiles of the 71 tracts, so "low" and "high" ar
 **Data Quality:**
 -  Distances and walk zones are calculated based on straight-line distance, so it may overstate accessibility.
 -  The DVRPC boundary has been used as a strict cutoff. So the study area along the edge of West Windsor–Plainsboro may understate accessibility to amenities.
+
+
+**Use of AI tools:** I have used AI as a writing assistant to debug Python code, especially for producing the bivariate choropleth map. 
