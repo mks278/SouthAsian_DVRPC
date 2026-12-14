@@ -18,7 +18,7 @@ This project looks at where the South Asian community has grown in the 9-county 
 
 ![South Asian share of population by census tract in three periods, and change over the decade](static_map1_south_asian_growth.png)
 
-The region's South Asian population grew from about 114,500 (2010–14) to 155,700 (2015–19) and 175,100 (2020–24), an increase of about 53%. Growth is concentrated in a few suburban clusters, led by West Windsor and Plainsboro in Mercer County, NJ, with a second cluster in central Chester County, PA, and newer growth in parts of Montgomery and Burlington counties.
+The region's South Asian population grew from about 114,500 (2010–14) to 155,700 (2015–19) and 175,100 (2020–24), an increase of about 53%. Growth is concentrated in a few suburban clusters, led by West Windsor and Plainsboro in Mercer County, NJ, with a second cluster in central Chester County, PA, and newer growth in parts of Montgomery and Burlington counties. 
 
 ---
 
@@ -101,5 +101,5 @@ Classes for both variables are tertiles of the 71 tracts, so "low" and "high" ar
 - For bivariate classes, the percentage of the South Asian population and the suitability score have been classified into three categories.
 
 **Data Quality:**
--  Distances and walk zones are calculated based on straight-line distance, so it may overstate the accessibility.
+-  Distances and walk zones are calculated based on straight-line distance, so it may overstate accessibility.
 -  The DVRPC boundary has been used as a strict cutoff. So the study area along the edge of West Windsor–Plainsboro may understate accessibility to amenities.
